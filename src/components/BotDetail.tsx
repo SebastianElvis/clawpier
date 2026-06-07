@@ -976,6 +976,7 @@ function HealthCheckSection({
 function getQuickCommands(agentType?: AgentType) {
   if (agentType === "Hermes") {
     return [
+      { label: "Activate venv", command: ". .venv/bin/activate" },
       { label: "hermes setup", command: "hermes setup" },
       { label: "hermes status", command: "hermes status" },
       { label: "hermes --help", command: "hermes --help" },
